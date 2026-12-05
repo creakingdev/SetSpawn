@@ -1,0 +1,39 @@
+#  ┌────────────────────────────────────────────────────────────┐
+#  │  SetSpawn                                                  │
+#  └────────────────────────────────────────────────────────────┘
+#
+#  Messages use MiniMessage: https://docs.papermc.io/adventure/minimessage/format
+#
+#    Colors    <gray>  <dark_gray>  <white>  <#a1a1aa>
+#    Styles    <bold>  <italic>  <underlined>  <reset>
+#    Gradient  <gradient:#f4f4f5:#71717a>text</gradient>
+#
+#  Every message accepts <prefix>. Extra placeholders are listed above each message.
+#  Set a message to "" to turn it off.
+
+teleport:
+  # Send players to spawn the first time they join.
+  first-join: true
+  # Send players to spawn every time they join.
+  every-join: false
+  # Send players to spawn when they respawn without a bed or respawn anchor.
+  respawn: true
+  # Sound played after /spawn, e.g. "minecraft:entity.player.levelup". Set to "" to turn it off.
+  sound: "minecraft:entity.enderman.teleport"
+
+messages:
+  prefix: "<dark_gray><bold>»</bold></dark_gray> <gray><bold>Spawn</bold></gray> <dark_gray>|</dark_gray> "
+
+  # <world> <x> <y> <z>
+  spawn-set: "<prefix><gray>Spawn set at <white><bold><x>, <y>, <z></bold></white> in <white><bold><world></bold></white>."
+
+  teleported: "<prefix><gray>Teleported to <white><bold>spawn</bold></white>."
+
+  # <player>
+  teleported-other: "<prefix><gray>Sent <white><bold><player></bold></white> to spawn."
+
+  no-spawn: "<prefix><gray>No spawn is set. Use <white><bold>/setspawn</bold></white> first."
+
+  players-only: "<prefix><gray>Only players can use this command."
+
+  reloaded: "<prefix><gray>Configuration reloaded."

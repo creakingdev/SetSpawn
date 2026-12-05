@@ -1,0 +1,18 @@
+name: SetSpawn
+version: '${version}'
+main: io.github.creakingdev.setspawn.SetSpawnPlugin
+api-version: '26.3'
+description: A clean, lightweight spawn plugin.
+author: creakingdev
+website: https://github.com/creakingdev/SetSpawn
+
+permissions:
+  setspawn.spawn:
+    description: Teleport yourself to spawn.
+    default: true
+  setspawn.spawn.others:
+    description: Teleport other players to spawn.
+    default: op
+  setspawn.admin:
+    description: Set the spawn and reload the configuration.
+    default: op
